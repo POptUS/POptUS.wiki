@@ -6,6 +6,14 @@ __TODO__: This is very much a work in progress.
   * Close issues that are finished or no longer valid
   * Add comments needed to bring Issues up-to-date
 * All gatekeepers should converge on set of high-level tasks/goals for release
+* One mandatory task is always to review and update compatible/supported Python and external dependencies
+  * [Python version support](https://devguide.python.org/versions)
+  * [Numpy version support](https://numpy.org/neps/nep-0029-deprecation_policy.html#support-table)
+  * Check support/compatability in [Scipy release notes](https://docs.scipy.org/doc/scipy/release.html)
+  * Check `pyproject.toml` including Python version classifiers
+  * `tox.ini`
+* An associated mandatory task is to modernize all repository actions in accord with changes to supported versions and updated GH action infrastructure
+  * [Supported action runner images](https://github.com/actions/runner-images)
 * Where necessary, create an issue for each tasks that will need to be done to support release
 * Classify all current issues as release, post-release cleanup, or long term.
 * Create and populate a new release Issue and document release

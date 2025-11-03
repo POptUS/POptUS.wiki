@@ -38,16 +38,18 @@ As work proceeds,
 * Determine new version based on changes made since last release (semantic versioning)
 * Confirm that changes made in release do not break an xSDK requirements
 * Confirm that all actions passing on last commit in `main`
-* Review contents of Sphinx docs
-  * From RTD rendering of last PR into `main`
-  * Generated locally with `tox`
-* Review contents of Jupyter book including interactivity
-  * Generated locally with `tox`
 * Review content of post-release Issue to ensure that it has captured all changes/additions
 * Review content of release Issue and all subissues/PRs to assess state of release
   * All tasks that needed to be done for release have been performed with acceptable verification
   * All tasks were carried out in mutually consistent way
   * All changes to documentation and examples required by the tasks were made
+* Perform any review of the action logs deemed necessary based on the changes included in the release
+* Perform any review of the artifacts created by the actions deemed necessary based on the changes included in the release
+* Review contents of Sphinx docs
+  * From RTD rendering of last PR into `main`
+  * Generated locally with `tox`
+* Review contents of Jupyter book including interactivity
+  * Generated locally with `tox`
 * Create a draft release
 * Tag latest commit on `main` with the release's version `vX.Y.Z`
 * Confirm that all actions have passed

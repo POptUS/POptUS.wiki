@@ -52,12 +52,14 @@ As work proceeds,
 * Convert draft release to publish and review its contents
 * Since the release candidates were studied pre-release, confirm that the build/publish release action did not run
 * Confirm that the Sphinx action ran and that the official User and Developer Guide were published to RTD
-  * Confirm published with the releases version
+  * Confirm published with the release's version
   * Review the content
 * Confirm that the publish Jupyter book action ran and that the book was published to the GH page.
-  * Confirm published with the releases version
+  * Confirm published with the release's version
   * Review the content
   * Check that all possible notebook interactions function
+* Upload release distributions to TestPyPI and confirm readiness.
+* Upload release distributions to PyPI and confirm correct content on package's PyPI page.
 * Gatekeepers and others to repeat beta testing by using installations from PyPI
   * This should include installing/testing each of the release candidate distributions in clean venvs
 

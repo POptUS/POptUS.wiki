@@ -2,6 +2,8 @@ __TODO__: This is very much a work in progress.
 
 ### Plan Release
 * Determine who will lead release effort
+* Determine state of actions
+  * What test setups are presently excluded and can/should we address those?
 * Review current set of Issues
   * Close issues that are finished or no longer valid
   * Add comments needed to bring Issues up-to-date
@@ -38,6 +40,7 @@ As work proceeds,
 * Determine new version based on changes made since last release (semantic versioning)
 * Confirm that changes made in release do not break an xSDK requirements
 * Confirm that all actions passing on last commit in `main`
+* Confirm that all `tox` tasks function correctly
 * Review content of post-release Issue to ensure that it has captured all changes/additions
 * Review content of release Issue and all subissues/PRs to assess state of release
   * All tasks that needed to be done for release have been performed with acceptable verification
